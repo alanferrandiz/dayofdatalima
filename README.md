@@ -8,7 +8,8 @@ Explica cómo funciona la aplicación, qué datos viajan a Claude, las barreras 
 
 ## Características
 
-- **Español o inglés.** Pregunta en cualquiera de los dos idiomas y responde en el mismo.
+- **Español o inglés.** Pregunta en cualquiera de los dos idiomas. Los documentos también están en ambos y se pueden filtrar.
+- **Permisos por rol (RLS).** Admin ve todo. Operativo ve solo sus categorías. El filtro está en Azure SQL.
 - **Solo datos de la empresa.** Responde sobre cotizaciones, pólizas, siniestros y documentos. Los temas personales o ajenos se rechazan con un aviso.
 - **Gráficas a pedido.** Dibuja barras, líneas o dona en el chat, solo cuando alguien las pide.
 - **Página exacta.** Cuando responde desde un PDF, enlaza la página de donde salió el dato.
