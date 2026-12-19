@@ -17,3 +17,7 @@ Explica cómo funciona la aplicación, qué datos viajan a Claude, las barreras 
 - **Costo a la vista.** Muestra los tokens y los dólares de cada pregunta y de cada gráfica.
 - **Historial por usuario.** Una sección aparte muestra qué preguntó cada persona, cuántos tokens usó y cuánto costó.
 - **Operación completa.** Crea cotizaciones, las convierte en pólizas, registra siniestros y sube PDF. Indica si cada PDF ya está indexado para el chat.
+
+## Presentación
+
+[Ver la presentación en PDF](presentacion.pdf)
