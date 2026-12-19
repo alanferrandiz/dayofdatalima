@@ -5,3 +5,14 @@ Documentación de la demo de Generative BI con Claude API y Azure SQL, presentad
 Sitio: https://alanferrandiz.github.io/dayofdatalima/
 
 Explica cómo funciona la aplicación, qué datos viajan a Claude, las barreras de seguridad, el modelo de datos y cuánto cuesta cada recurso. Todos los datos son ficticios. Este repositorio no contiene claves ni el código de la aplicación.
+
+## Características
+
+- **Español o inglés.** Pregunta en cualquiera de los dos idiomas y responde en el mismo.
+- **Solo datos de la empresa.** Responde sobre cotizaciones, pólizas, siniestros y documentos. Los temas personales o ajenos se rechazan con un aviso.
+- **Gráficas a pedido.** Dibuja barras, líneas o dona en el chat, solo cuando alguien las pide.
+- **Página exacta.** Cuando responde desde un PDF, enlaza la página de donde salió el dato.
+- **Preguntas sugeridas.** Ideas por categoría, con parámetros para elegir, y un botón de preguntas al azar.
+- **Costo a la vista.** Muestra los tokens y los dólares de cada pregunta y de cada gráfica.
+- **Historial por usuario.** Una sección aparte muestra qué preguntó cada persona, cuántos tokens usó y cuánto costó.
+- **Operación completa.** Crea cotizaciones, las convierte en pólizas, registra siniestros y sube PDF. Indica si cada PDF ya está indexado para el chat.
