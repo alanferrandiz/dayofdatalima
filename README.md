@@ -4,7 +4,7 @@ Documentación de la demo de Generative BI con Claude API y Azure SQL, presentad
 
 Sitio: https://alanferrandiz.github.io/dayofdatalima/
 
-Explica cómo funciona la aplicación, qué datos viajan a Claude, las barreras de seguridad, el modelo de datos y cuánto cuesta cada recurso. Todos los datos son ficticios. Este repositorio no contiene claves ni el código de la aplicación.
+Explica cómo funciona la aplicación, qué datos viajan a Claude, las barreras de seguridad, el modelo de datos y cuánto cuesta cada recurso. Todos los datos son ficticios. Incluye un ejemplo real paso a paso, el diccionario de datos, la seguridad por fila, una guía para construir el tuyo, preguntas frecuentes y un glosario. Este repositorio no contiene claves. Solo muestra fragmentos resumidos de código.
 
 ## Características
 
